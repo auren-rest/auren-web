@@ -1,4 +1,4 @@
-import { CONTACT_EMAIL, CONTACT_MAILTO, ZENT_URL } from "@/lib/config";
+import { AURENONE_URL, CONTACT_EMAIL, CONTACT_MAILTO, ZENT_URL } from "@/lib/config";
 import {
   AurenLogo,
   SiteFooter,
@@ -16,6 +16,7 @@ export function Header() {
         </SmartLink>
       }
       links={[
+        { label: "AurenOne POS", href: "/aurenone" },
         { label: "Use cases", href: "/#automations" },
         { label: "Workflow explorer", href: "/#explorer" },
         { label: "Products", href: "/#products" },
@@ -24,7 +25,7 @@ export function Header() {
       ]}
       actions={[
         { label: "Zent — Explore the Platform", href: ZENT_URL, variant: "secondary" },
-        { label: "Explore the workflow", href: "/#explorer", variant: "glow" },
+        { label: "Try AurenOne", href: "/aurenone#pricing", variant: "glow" },
       ]}
     />
   );
@@ -59,7 +60,10 @@ export function Footer() {
         },
         {
           title: "Products",
-          links: [{ label: "Zent — Server Monitoring", href: ZENT_URL }],
+          links: [
+            { label: "AurenOne — POS for retail", href: "/aurenone" },
+            { label: "Zent — Server Monitoring", href: ZENT_URL },
+          ],
         },
         {
           title: "Legal",

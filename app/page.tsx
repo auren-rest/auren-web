@@ -42,6 +42,10 @@ const faqs = [
     a: "Auren is an independent software company that builds reliable products for developers and modern digital businesses. Its first product is Zent, a server-monitoring product.",
   },
   {
+    q: "What is AurenOne?",
+    a: "AurenOne is Auren’s point-of-sale and retail management product for small and growing shops in Sri Lanka: selling, stock, customers, staff and reports in one system, in English and Sinhala. See the AurenOne page for plans.",
+  },
+  {
     q: "What is Zent?",
     a: "Zent is Auren’s server-monitoring product, designed to help teams know when something breaks, understand why, and keep their services running. Its planned scope includes uptime checks, response-time tracking, resource monitoring, incident history and alerts.",
   },
@@ -327,6 +331,38 @@ export default function Home() {
           </Reveal>
         </div>
       </Section>
+
+      {/* AurenOne */}
+      <section aria-labelledby="aurenone-title" data-tone="inverted" className="border-t border-line bg-ink text-white">
+        <Container className="py-16 md:py-24">
+          <Reveal>
+            <a
+              href="/aurenone"
+              className="group relative block overflow-hidden rounded-xl border border-line bg-panel p-8 transition-colors duration-300 hover:border-white hover:bg-charcoal md:p-12"
+            >
+              <div className="grid items-center gap-8 md:grid-cols-12">
+                <div className="md:col-span-8">
+                  <Tag className="text-gray-400">A product by Auren</Tag>
+                  <h2 id="aurenone-title" className="mt-6 text-3xl font-medium tracking-display md:text-4xl">
+                    AurenOne. The POS that runs the whole shop.
+                  </h2>
+                  <p className="mt-4 max-w-2xl leading-relaxed text-gray-300">
+                    Sell, track stock, know your customers and see your profit in one calm
+                    system, in English and Sinhala, even when the internet drops. Monthly
+                    plans from LKR 3,000 for small shops.
+                  </p>
+                </div>
+                <div className="md:col-span-4 md:text-right">
+                  <span className="inline-flex items-center gap-2 border-b border-white pb-1 text-sm font-medium">
+                    See AurenOne
+                    <ArrowUpRight aria-hidden="true" className="size-4" strokeWidth={1.5} />
+                  </span>
+                </div>
+              </div>
+            </a>
+          </Reveal>
+        </Container>
+      </section>
 
       {/* Zent in the automation ecosystem */}
       <section aria-labelledby="zent-eco-title" data-tone="inverted" className="border-t border-line bg-ink text-white">
